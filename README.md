@@ -127,7 +127,7 @@
 <summary><b>📈 Gráfico de atividade</b></summary>
 <br/>
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=intibohmann&bg_color=0a192f&color=ccd6f6&line=64ffda&point=ccd6f6&area=true&area_color=64ffda&hide_border=true&title_color=64ffda" alt="Gráfico de atividade" width="100%"/>
+<img src="https://ghchart.rshah.org/64ffda/intibohmann" alt="Calendário de contribuições" width="100%"/>
 </div>
 </details>
 
